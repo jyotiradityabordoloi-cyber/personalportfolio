@@ -288,6 +288,6 @@ export const identityLines: [string, string][] = [
   ["Product", "Builder"],
   ["Thinks", "in data"],
   ["Builds", "with AI"],
-  ["Hiring", "an APM?"],
+  ["Users", "first."],
   ["Let's", "talk."],
 ];
