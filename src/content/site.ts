@@ -281,3 +281,13 @@ export const journeyStats = [
   { value: "B.Tech", label: "ECE, VIT Vellore" },
   { value: "IEEE", label: "Published author" },
 ];
+
+/* Identity headline: the swinging tag swaps these as it passes.
+   The first is the default and the accessible heading. Keep each line ≤ 8 characters. */
+export const identityLines: [string, string][] = [
+  ["Product", "Builder"],
+  ["Thinks", "in data"],
+  ["Builds", "with AI"],
+  ["Hiring", "an APM?"],
+  ["Let's", "talk."],
+];

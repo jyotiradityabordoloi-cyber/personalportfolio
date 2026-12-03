@@ -25,6 +25,7 @@ import {
   Zap,
 } from "lucide-react";
 import { skills, type Skill, type SkillGroup } from "@/content/site";
+import { SwingHeadline } from "./SwingHeadline";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -78,14 +79,7 @@ function IdentityBlock({ animateList = false }: { animateList?: boolean }) {
     <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr] lg:items-end">
       <div>
         <p className="kicker text-muted">02 — Identity</p>
-        <h2
-          id="identity-title"
-          className="mt-6 font-display text-[48px] font-extrabold uppercase leading-[0.92] tracking-[-0.02em] [text-shadow:0_0_40px_rgba(255,255,255,.18)] md:text-[88px]"
-        >
-          Product
-          <br />
-          Builder
-        </h2>
+        <SwingHeadline />
         <p className="mt-6 max-w-lg text-[15px] leading-relaxed text-muted">
           I practise product management by doing it: product teardowns, analytics case studies and AI projects shipped
           with engineers. Now looking for <span className="text-fg">my first APM role</span>.
