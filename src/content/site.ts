@@ -118,7 +118,6 @@ export const skills: SkillGroup[] = [
       { name: "ChatGPT", logo: "/icons/openai.svg", ink: true },
       { name: "Groq", logo: "/icons/groq.svg" },
       { name: "Ollama", logo: "/icons/ollama.svg", ink: true },
-      { name: "n8n", logo: "/icons/n8n.svg" },
       { name: "Zapier", logo: "/icons/si-zapier.svg" },
       { name: "Lovable", logo: "/icons/lovable.svg" },
       { name: "VS Code", logo: "/icons/visual-studio-code.svg" },
